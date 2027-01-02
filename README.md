@@ -1,6 +1,6 @@
-### Welcome to my corner of GitHub — I'm nova-core3 👋
+### Welcome to my corner of GitHub — I'm Yudha Prameswari 👋
 
-Happiest when a messy script turns into a clean little program — one commit at a time. Based in Pasuruan.
+Happiest when a messy script turns into a clean little program — one commit at a time. Based in Pasuruan, Indonesia.
 
 <table>
   <tr>
@@ -12,9 +12,9 @@ Happiest when a messy script turns into a clean little program — one commit at
         <li>📚 Currently reading whatever the docs link to</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Groovy-fb923c?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
-        <img src="https://img.shields.io/badge/Grails-fb923c?style=for-the-badge&logoColor=white" alt="Grails" />
-        <img src="https://img.shields.io/badge/Spock-fb923c?style=for-the-badge&logoColor=white" alt="Spock" />
+        <img src="https://img.shields.io/badge/Groovy-4ce1d9?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
+        <img src="https://img.shields.io/badge/Grails-4ce1d9?style=for-the-badge&logoColor=white" alt="Grails" />
+        <img src="https://img.shields.io/badge/Spock-4ce1d9?style=for-the-badge&logoColor=white" alt="Spock" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -26,15 +26,15 @@ Happiest when a messy script turns into a clean little program — one commit at
 
 **Currently**
 
-- ⚙️ making CI faster by a minute
-- 🔍 chasing a flaky test
-- 🍵 tea, then try again
+- 🐛 chasing a bug that only shows up on Fridays
+- 📝 turning tickets into changelogs
+- 🍜 looking for a good bowl of noodles
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/nova-core3?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/nova-core3"><img src="https://img.shields.io/badge/GitHub-@nova--core3-fb923c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/nova-core3"><img src="https://img.shields.io/badge/GitHub-@nova--core3-4ce1d9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Thanks for reading — take what is useful and ignore the rest.</sub>
